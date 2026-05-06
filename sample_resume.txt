@@ -1,0 +1,24 @@
+John Doe
+Software Developer
+
+Skills:
+Python, FastAPI, Flask, REST API, PostgreSQL, MySQL, Docker, AWS, Git, GitHub Actions, React, JavaScript, HTML, CSS, TypeScript, Redis, MongoDB.
+
+Experience:
+Senior Backend Developer | Tech Solutions Inc. | 2021 - Present
+- Built scalable microservices using Python and FastAPI.
+- Migrated legacy database to PostgreSQL, improving query performance by 40%.
+- Implemented CI/CD pipelines using GitHub Actions and AWS.
+- Mentored junior developers and led code reviews.
+
+Full Stack Developer | WebCraft Agency | 2019 - 2021
+- Developed responsive web applications using React and Node.js.
+- Integrated third-party APIs and managed cloud deployments on AWS.
+
+Education:
+Bachelor of Science in Computer Science | State University
+
+Projects:
+- AI Resume Parser: Built a tool using Python and Gemini API.
+- E-commerce Platform: Developed a high-traffic backend using Flask and Redis.
+- Monitoring Dashboard: Created a real-time dashboard with React and WebSockets.

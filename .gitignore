@@ -1,0 +1,12 @@
+.env
+.env.local
+.streamlit/secrets.toml
+__pycache__/
+*.pyc
+.venv/
+venv/
+.DS_Store
+*.log
+.pytest_cache/
+exports/
+data/

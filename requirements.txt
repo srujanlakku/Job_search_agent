@@ -1,0 +1,9 @@
+streamlit
+google-genai
+pymupdf
+python-docx
+pandas
+python-dotenv
+pydantic
+tenacity
+pytest

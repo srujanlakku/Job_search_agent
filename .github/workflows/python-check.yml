@@ -1,0 +1,27 @@
+name: Python Syntax & Tests Check
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+    - uses: actions/checkout@v3
+    - name: Set up Python 3.11
+      uses: actions/setup-python@v4
+      with:
+        python-version: "3.11"
+    - name: Install dependencies
+      run: |
+        python -m pip install --upgrade pip
+        pip install -r requirements.txt
+    - name: Run Syntax Check
+      run: |
+        python -m py_compile app.py config.py resume_parser.py gemini_service.py schemas.py utils.py job_portals.py match_score.py search_providers.py storage.py
+    - name: Run Tests
+      run: |
+        pytest
